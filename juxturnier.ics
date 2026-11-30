@@ -27,7 +27,8 @@ DTSTART;TZID=Europe/Berlin:20270717T110000
 DTEND;TZID=Europe/Berlin:20270717T180000
 SUMMARY:⚽ Jux-Turnier (KC Mamas Stolz)
 LOCATION:Im Erlfeld 4\, 48317 Drensteinfurt
-DESCRIPTION:Jux-Turnier – 5 + Torwart\, gemischte Teams möglich.\n11:00 bis ca. 18:00 Uhr\, danach Party 🎉\nAnmeldung per DM oder WhatsApp.
+DESCRIPTION:Jux-Turnier – 5 + Torwart\, gemischte Teams möglich.\n11:00 
+ bis ca. 18:00 Uhr\, danach Party 🎉\nAnmeldung per DM oder WhatsApp.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jux-Turnier
