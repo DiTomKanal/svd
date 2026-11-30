@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jux-Turnier in den Kalender</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#efebcf;margin:0;padding:28px 16px;color:#1c1b18;text-align:center}
+  .card{max-width:440px;margin:0 auto;background:#fff;border-radius:16px;padding:24px 20px;box-shadow:0 4px 16px rgba(60,45,10,.15)}
+  h1{font-size:1.5rem;margin:0 0 6px;letter-spacing:.05em}
+  p{margin:6px 0;line-height:1.45}
+  a.btn{display:block;margin:14px 0;padding:16px;border-radius:12px;text-decoration:none;font-weight:700;font-size:1.05rem}
+  .apple{background:#1c1b18;color:#fff}
+  .google{background:#1a73e8;color:#fff}
+  .file{background:#e9e5c9;color:#1c1b18}
+  small{color:#555;display:block;margin-top:12px;line-height:1.4}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>⚽ JUX-TURNIER</h1>
+  <p><b>Sa, 17.07.2027 · 11–18 Uhr</b><br>danach Party 🎉<br>Im Erlfeld 4, 48317 Drensteinfurt</p>
+  <a id="apple" class="btn apple" href="juxturnier.ics"> iPhone-Kalender</a>
+  <a id="google" class="btn google" href="#">📅 Google / Samsung Kalender</a>
+  <a class="btn file" href="juxturnier.ics">⬇️ Kalenderdatei (.ics) laden</a>
+  <small>Samsung: „Google Kalender“ wählen – der Termin erscheint auch im Samsung-Kalender, wenn dein Google-Konto verbunden ist. Sonst die Kalenderdatei laden und mit dem Kalender öffnen.</small>
+</div>
+<script>
+  var g = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+    + '&text=' + encodeURIComponent('⚽ Jux-Turnier (KC Mamas Stolz)')
+    + '&dates=20270717T110000/20270717T180000&ctz=Europe/Berlin'
+    + '&location=' + encodeURIComponent('Im Erlfeld 4, 48317 Drensteinfurt')
+    + '&details=' + encodeURIComponent('Jux-Turnier – 5 + Torwart, gemischte Teams möglich.\n11:00 bis ca. 18:00 Uhr, danach Party 🎉\nAnmeldung: https://ditomkanal.github.io/svd/anmelden.html');
+  document.getElementById('google').href = g;
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  if (ios) { document.getElementById('google').style.display='none'; setTimeout(function(){ location.href='juxturnier.ics'; }, 300); }
+  else if (android) { document.getElementById('apple').style.display='none'; }
+</script>
+</body>
+</html>
