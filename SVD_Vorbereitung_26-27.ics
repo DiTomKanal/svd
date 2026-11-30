@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SVD//Vorbereitung 26-27//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SVD Vorbereitung 26/27
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-01@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270112T183000
+DTEND;TZID=Europe/Berlin:20270112T203000
+SUMMARY:SVD: Trainingsauftakt
+DESCRIPTION:Treffpunkt: 18:30 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-02@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270114T181500
+DTEND;TZID=Europe/Berlin:20270114T213000
+SUMMARY:SVD: Spiel Aramäer Ahlen (KLA) – Heimspiel
+DESCRIPTION:Treffpunkt: 18:15 Uhr\nAnstoß: 19:30 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-03@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270115T174500
+DTEND;TZID=Europe/Berlin:20270115T193000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 17:45 Uhr\nBeginn: 18:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-04@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270117T133000
+DTEND;TZID=Europe/Berlin:20270117T170000
+SUMMARY:SVD: Spiel Vorwärts Ahlen (BL) – Auswärts
+DESCRIPTION:Treffpunkt: 13:30 Uhr\nAnstoß: 15:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-05@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270119T184500
+DTEND;TZID=Europe/Berlin:20270119T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-06@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270121T184500
+DTEND;TZID=Europe/Berlin:20270121T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-07@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270123T104500
+DTEND;TZID=Europe/Berlin:20270123T120000
+SUMMARY:SVD: Spinning (Oase)
+DESCRIPTION:Treffpunkt: 10:45 Uhr\nBeginn: 11:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-08@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270124T133000
+DTEND;TZID=Europe/Berlin:20270124T170000
+SUMMARY:SVD: Spiel Ostbevern (KLA) – Auswärts
+DESCRIPTION:Treffpunkt: 13:30 Uhr\nAnstoß: 15:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-09@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270126T181500
+DTEND;TZID=Europe/Berlin:20270126T213000
+SUMMARY:SVD: Spiel Gievenbeck 2 – Heimspiel
+DESCRIPTION:Treffpunkt: 18:15 Uhr\nAnstoß: 19:30 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-10@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270128T184500
+DTEND;TZID=Europe/Berlin:20270128T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-11@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270130T104500
+DTEND;TZID=Europe/Berlin:20270130T120000
+SUMMARY:SVD: Spinning (Oase)
+DESCRIPTION:Treffpunkt: 10:45 Uhr\nBeginn: 11:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-12@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270131T133000
+DTEND;TZID=Europe/Berlin:20270131T170000
+SUMMARY:SVD: Spiel SV Herbern (BL) – Auswärts
+DESCRIPTION:Treffpunkt: 13:30 Uhr\nAnstoß: 15:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-13@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270202T184500
+DTEND;TZID=Europe/Berlin:20270202T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-14@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270204T184500
+DTEND;TZID=Europe/Berlin:20270204T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-15@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270205T174500
+DTEND;TZID=Europe/Berlin:20270205T193000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 17:45 Uhr\nBeginn: 18:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-16@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270207T133000
+DTEND;TZID=Europe/Berlin:20270207T170000
+SUMMARY:SVD: Spiel VFL Mark (KLA) – Auswärts
+DESCRIPTION:Treffpunkt: 13:30 Uhr\nAnstoß: 15:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-17@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270209T184500
+DTEND;TZID=Europe/Berlin:20270209T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-18@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270210T181500
+DTEND;TZID=Europe/Berlin:20270210T213000
+SUMMARY:SVD: Spiel Vorhelm (KLA) – Heimspiel
+DESCRIPTION:Treffpunkt: 18:15 Uhr\nAnstoß: 19:30 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-19@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270212T174500
+DTEND;TZID=Europe/Berlin:20270212T193000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 17:45 Uhr\nBeginn: 18:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-20@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270214T133000
+DTEND;TZID=Europe/Berlin:20270214T170000
+SUMMARY:SVD: Spiel Walstedde (KLA) – Auswärts
+DESCRIPTION:Treffpunkt: 13:30 Uhr\nAnstoß: 15:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-21@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270216T184500
+DTEND;TZID=Europe/Berlin:20270216T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-22@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270218T184500
+DTEND;TZID=Europe/Berlin:20270218T203000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 18:45 Uhr\nBeginn: 19:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-23@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270219T174500
+DTEND;TZID=Europe/Berlin:20270219T193000
+SUMMARY:SVD: Training
+DESCRIPTION:Treffpunkt: 17:45 Uhr\nBeginn: 18:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:svd-vorbereitung-2627-24@svd
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270221T133000
+DTEND;TZID=Europe/Berlin:20270221T170000
+SUMMARY:SVD: Start Amelsbüren – Auswärts
+DESCRIPTION:Treffpunkt: 13:30 Uhr\nAnstoß: 15:00 Uhr\n\nBitte zu jeder Einheit Laufschuhe mitbringen!
+END:VEVENT
+END:VCALENDAR
